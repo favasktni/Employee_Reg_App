@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "492378057795",
+    "firebase_url": "https://finalproject-3292a-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "finalproject-3292a",
+    "storage_bucket": "finalproject-3292a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:492378057795:android:a0ca609e6f31be3c5bf8f6",
+        "android_client_info": {
+          "package_name": "com.example.final_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfpfS0bo5Jsj1NZevAi5Tnd9oc12zXElo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
